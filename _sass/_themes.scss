@@ -5,16 +5,19 @@
 :root {
   --global-bg-color: #{$white-color};
   --global-code-bg-color: #{$code-bg-color-light};
-  --global-text-color: #{$black-color};
-  --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$purple-color};
-  --global-hover-color: #{$purple-color};
+  --global-text-color: #26384d;
+  --global-text-color-light: #52657c;
+  --global-heading-color: #102c4e;
+  --global-theme-color: #145db2;
+  --global-hover-color: #0b4489;
+  --global-accent-bg: #eaf3ff;
+  --global-accent-border: #b7cfec;
   --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-dark};
+  --global-footer-bg-color: #132d4b;
   --global-footer-text-color: #{$grey-color-light};
   --global-footer-link-color: #{$white-color};
   --global-distill-app-color: #{$grey-color};
-  --global-divider-color: rgba(0, 0, 0, 0.1);
+  --global-divider-color: #dce5ef;
   --global-card-bg-color: #{$white-color};
 
   --global-tip-block: #42b983;
@@ -53,19 +56,22 @@
 }
 
 html[data-theme="dark"] {
-  --global-bg-color: #{$grey-color-dark};
+  --global-bg-color: #101a28;
   --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #{$grey-color-light};
-  --global-text-color-light: #{$grey-color-light};
-  --global-theme-color: #{$cyan-color};
-  --global-hover-color: #{$cyan-color};
-  --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-light};
-  --global-footer-text-color: #{$grey-color-dark};
-  --global-footer-link-color: #{$black-color};
+  --global-text-color: #dae5f1;
+  --global-text-color-light: #b1c3d8;
+  --global-heading-color: #eef6ff;
+  --global-theme-color: #8ec2ff;
+  --global-hover-color: #bddcff;
+  --global-accent-bg: #1c3553;
+  --global-accent-border: #43668f;
+  --global-hover-text-color: #101a28;
+  --global-footer-bg-color: #0b1420;
+  --global-footer-text-color: #b1c3d8;
+  --global-footer-link-color: #daebff;
   --global-distill-app-color: #{$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{$grey-900};
+  --global-divider-color: #30435a;
+  --global-card-bg-color: #162436;
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
